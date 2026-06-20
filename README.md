@@ -220,20 +220,3 @@ Selama pengembangan aplikasi Project Bookshelf, terdapat beberapa tantangan yang
 
 **Pembelajaran Utama**: Pentingnya pemisahan concern antara layer (Model, Service, Repository), testing yang matang untuk mencegah regresi, dan dokumentasi kode yang jelas untuk maintainability jangka panjang.
 
----
-
-## License
-
-Proyek ini dilisensikan di bawah MIT License - lihat file [LICENSE](LICENSE) untuk detail.
-
----
-
-## Support & Kontak
-
-Untuk pertanyaan atau dukungan:
-- 📧 Buka issue di [GitHub Issues](https://github.com/Zhofran27/Project-Bookshelf/issues)
-- 💬 Mulai diskusi di [GitHub Discussions](https://github.com/Zhofran27/Project-Bookshelf/discussions)
-
----
-
-**Happy Reading! 📚**
