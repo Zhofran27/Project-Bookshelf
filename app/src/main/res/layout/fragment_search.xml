@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/color_background"
+    android:padding="16dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Search"
+        android:textColor="@color/color_gold"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Search Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <EditText
+            android:id="@+id/et_search"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:hint="Cari judul, penulis, genre..."
+            android:textColor="@color/color_text_primary"
+            android:textColorHint="@color/color_text_secondary"
+            android:background="@color/color_card"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:inputType="text"
+            android:imeOptions="actionSearch"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btn_search"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:text="CARI"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:backgroundTint="@color/color_gold"/>
+
+    </LinearLayout>
+
+    <!-- Hot Search -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hot Search:"
+        android:textColor="@color/color_text_secondary"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btn_fiction"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Fiction"
+            android:textColor="@color/color_gold"
+            android:textSize="12sp"
+            android:backgroundTint="@color/color_card"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btn_novel"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Novel"
+            android:textColor="@color/color_gold"
+            android:textSize="12sp"
+            android:backgroundTint="@color/color_card"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btn_psychology"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Psychology"
+            android:textColor="@color/color_gold"
+            android:textSize="12sp"
+            android:backgroundTint="@color/color_card"/>
+
+    </LinearLayout>
+
+    <!-- No Result -->
+    <TextView
+        android:id="@+id/tv_no_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Buku tidak ditemukan 😔"
+        android:textColor="@color/color_text_secondary"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Search Results -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_search_results"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>
